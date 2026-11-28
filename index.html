@@ -12,15 +12,17 @@
      <header class="header">
 
         <div class="logo">
+            <a class="logo" href="index.html">
             <img src="images/logo.png" alt="Idsenghid Logo">
             <h1 style="color: #830000;">IDSENGHID</h1>
+            </a>
             
         </div>
 
         <nav class="navbar">
             <ul>
                 <li><a href="#home">Home</a></li>
-                <li><a href="#products">Products</a></li>
+                <li><a href="product.html">Products</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#contacts">Contacts</a></li>
                 <li><a href="#footer">Footer</a></li>
@@ -33,10 +35,12 @@
      <!--Hero section-->
      <section class ="hero" id="home">
         <div class="hero-content">
-            <h2>Welcome to IDSENGHID</h2>
+            <p class="eyebrow">INDIGENOUS HERITAGE · BUKIDNON</p>
+            <h1>Welcome to <span>IDSENGHID</span></h1>
             <p>Where tradition meets Craftmanship</p>
 
-            <p class="description">Discover the beauty of Indegenous Craftmanship with our curated collection of ethnic products. From handwoven textiles to intricately designed jewelry, each piece tells a story of heritage and artistry.
+            <p class="description">
+                Discover the beauty of Indigenous Craftmanship with our curated collection of ethnic products. From handwoven textiles to intricately designed jewelry, each piece tells a story of heritage and artistry.
 
                 Explore our range and bring a touch of tradition into your home.
 
@@ -51,7 +55,6 @@
             <a href="#about" class="btn-secondary">
                 Discover Our Story
             </a>
-
         </div>
     </div>
 </section>
@@ -67,59 +70,55 @@
  </section>
 
  <!-- Products Section -->
-<section id="products" class="products">
-
-    <p class= "tagline" style="color: #eed1d1;">DISCOVER OUR COLLECTION</p>
-    <h2 style="color: #E5D5BA">Our Products</h2>
+<section id="products" class="products-preview section-space">
+    <div class="section-heading light-heading">
+    <p class= "eyebrow" style="color: #4e0808;">DISCOVER OUR COLLECTION</p>
+    <h2 style="color: #4d3103">Our Products</h2>
+    <p>Explore our handcrafted bags and accessories.</p>
+    </div>
 
     <div class="product-container">
-
-    <div class="product-card">
-        <h3>Handwoven Bags</h3>
+        <a class="product-container" href="products.html#handbags">
+            <img src="images/bag.jpg" alt="Handwoven bags" loading="lazy">
+            <span>Handwoven Bags</span>  
+        </a>
+        <a class="product-container" href="products.html#accesories">
+            <img src="images/etc.jpg" alt="Ethinic accesorries" loading="lazy">
+            <span>Ethnic Accessories</span>
+        </a>
+        <a class="product-container" href="product.html#bracelets">
+            <img src="images/brc.jpg" alt="Bracelets" loading="lazy">
+            <span>Bracelets</span>
+        </a>
     </div>
-
-    <div class="product-card">
-        <h3>Ethnic Accessories</h3>
-    </div>
-
-    <div class="product-card">
-        <h3>Ethnic Bracelets</h3>
-    </div>
-
+    
+    <a class="btn btn-light" href="products.html">View all Products</a> 
 </section>
 
 <!--  Contact section -->
-  <section id="contacts" class="contacts">
-    
-    <p class="tagline" style="color: #29251E;">LETS CONNECT</p>
-
+  <section id="contacts" class="contacts section-space">
+    <div class="eyebrow">LETS CONNECT</div>
     <h2>Get in Touch With Us</h2>
-
     <p>
         Interested in our products?
         We would love to hear form you.
     </p>
-
-    <p>Email: info@idsenghid.com</p>
-    <p>Location: Don Carlos, Bukidnon, Philippines</p>
-    
+    </div>
+    <div class="contact-details"></div>
+    <p><strong>Email</strong> <a href="mailto:@idsenghidtribalproductshop.com">@idsenghidtribalproductshop.com</a></p>
+    <p><strong>Location</strong> Don Carlos, Bukidnon, Philippines</p>
+    </div>
   </section>
+</main>
+
+
 
   <!-- Footer Section -->
-   <footer id="footer">
-
-    <h2>IDSENGHID</h2>
-
-    <p>
-        Preserving Culture. 
-    </p>
-
-    <p>
-        &copy; 2026 IDSENGHID. All rights reserved.
-    </p>
-    <p> Developed by: Maui Kyle</p>
-
+<footer class="site footer">
+    <a class="footer-brand" href="index.html">IDSENGHID</a>
+    <p>Preserving culture through craftsmanship.</p>
+    <p class="copyright">&copy; 2026 IDSENGHID. All rights reserved.</p>
+    <p class="developer-credit">Developed by Maui Kyle</p>
    </footer>
-
 </body>
 </html>
