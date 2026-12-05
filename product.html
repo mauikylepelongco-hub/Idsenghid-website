@@ -3,9 +3,234 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Products | IDSENGHID</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
-<body>
-    
+
+<body onload="showBasket()">
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="IDSENGHID LOGO">
+            <h1 style="color: #830000;">IDSENGHID</h1>
+        </div>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contacts">Contacts</a></li>
+                <li><a href="#basket">Basket (<span id="basket-count">0</span>)</a></li>
+                <li><a href="#footer">Footer</a></li>
+            </ul>
+        </nav>
+
+        <a href="index.html#contacts" class="contact-btn"> Contact Us</a>
+    </header>
+
+    <main>
+
+        <!-- Products Section -->
+        <section id="products" class="products">
+
+            <p class="tagline" style="color: #eed1d1;">SHOP OUR PRODUCTS</p>
+            <h2 class="page-title" style="color: #E5D5BA">Our Collection</h2>
+            <p class="intro">Discover our Indigenous products.</p>
+
+            <div class="product-container">
+
+                <!-- To change a price, change the number in the price line AND in the button -->
+                <div class="item-card">
+                    <img src="images/bag.jpg" alt="Handwoven Bags">
+                    <div class="item-info">
+                        <h3>Handwoven Bags</h3>
+                        <p>Colorful handwoven bags with bold traditional patterns.</p>
+                        <p class="price">&#8369;850</p>
+                        <button class="add-btn" onclick="addToBasket('Handwoven Bags', 850)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/etc.jpg" alt="Ethnic Accessories">
+                    <div class="item-info">
+                        <h3>Ethnic Accessories</h3>
+                        <p>Beaded necklaces and collars in traditional designs.</p>
+                        <p class="price">&#8369;450</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Accessories', 450)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/brc.jpg" alt="Ethnic Bracelets">
+                    <div class="item-info">
+                        <h3>Ethnic Bracelets</h3>
+                        <p>Bright beaded bracelets made with traditional patterns.</p>
+                        <p class="price">&#8369;150</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Bracelets', 150)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/brc.jpg" alt="Ethnic Bracelets">
+                    <div class="item-info">
+                        <h3>Ethnic Bracelets</h3>
+                        <p>Bright beaded bracelets made with traditional patterns.</p>
+                        <p class="price">&#8369;150</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Bracelets', 150)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/brc.jpg" alt="Ethnic Bracelets">
+                    <div class="item-info">
+                        <h3>Ethnic Bracelets</h3>
+                        <p>Bright beaded bracelets made with traditional patterns.</p>
+                        <p class="price">&#8369;150</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Bracelets', 150)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/brc.jpg" alt="Ethnic Bracelets">
+                    <div class="item-info">
+                        <h3>Ethnic Bracelets</h3>
+                        <p>Bright beaded bracelets made with traditional patterns.</p>
+                        <p class="price">&#8369;150</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Bracelets', 150)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/brc.jpg" alt="Ethnic Bracelets">
+                    <div class="item-info">
+                        <h3>Ethnic Bracelets</h3>
+                        <p>Bright beaded bracelets made with traditional patterns.</p>
+                        <p class="price">&#8369;150</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Bracelets', 150)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/brc.jpg" alt="Ethnic Bracelets">
+                    <div class="item-info">
+                        <h3>Ethnic Bracelets</h3>
+                        <p>Bright beaded bracelets made with traditional patterns.</p>
+                        <p class="price">&#8369;150</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Bracelets', 150)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/brc.jpg" alt="Ethnic Bracelets">
+                    <div class="item-info">
+                        <h3>Ethnic Bracelets</h3>
+                        <p>Bright beaded bracelets made with traditional patterns.</p>
+                        <p class="price">&#8369;150</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Bracelets', 150)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/brc.jpg" alt="Ethnic Bracelets">
+                    <div class="item-info">
+                        <h3>Ethnic Bracelets</h3>
+                        <p>Bright beaded bracelets made with traditional patterns.</p>
+                        <p class="price">&#8369;150</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Bracelets', 150)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/brc.jpg" alt="Ethnic Bracelets">
+                    <div class="item-info">
+                        <h3>Ethnic Bracelets</h3>
+                        <p>Bright beaded bracelets made with traditional patterns.</p>
+                        <p class="price">&#8369;150</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Bracelets', 150)">Add to Basket</button>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <img src="images/brc.jpg" alt="Ethnic Bracelets">
+                    <div class="item-info">
+                        <h3>Ethnic Bracelets</h3>
+                        <p>Bright beaded bracelets made with traditional patterns.</p>
+                        <p class="price">&#8369;150</p>
+                        <button class="add-btn" onclick="addToBasket('Ethnic Bracelets', 150)">Add to Basket</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Order Basket Section -->
+        <section id="basket" class="basket">
+
+            <p class="tagline">REVIEW YOUR ORDER</p>
+            <h2>Your Order Basket</h2>
+
+            <ul id="basket-list" class="basket-list"></ul>
+
+            <p class="basket-total">Total: <span id="basket-total">&#8369;0</span></p>
+
+            <button class="clear-btn" onclick="clearBasket()">Clear Basket</button>
+
+        </section>
+
+        <!-- Order Form Section -->
+        <section id="order" class="order">
+
+            <p class="tagline">PLACE YOUR ORDER</p>
+            <h2>Order Form</h2>
+
+            <form id="order-form" class="order-form" onsubmit="return checkOrder()">
+
+                <label for="cust-name">Full Name</label>
+                <input type="text" id="cust-name" placeholder="Your full name">
+
+                <label for="cust-phone">Phone Number</label>
+                <input type="tel" id="cust-phone" placeholder="e.g. 09123456789">
+
+                <label for="cust-email">Email (optional)</label>
+                <input type="email" id="cust-email" placeholder="you@example.com">
+
+                <label for="cust-address">Delivery Address</label>
+                <textarea id="cust-address" rows="3" placeholder="House no., street, barangay, city"></textarea>
+
+                <label for="cust-notes">Notes (optional)</label>
+                <textarea id="cust-notes" rows="3" placeholder="Anything we should know about your order"></textarea>
+
+                <button type="submit" class="submit-btn">Place Order</button>
+
+            </form>
+
+            <p id="order-message" class="message"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="footer">
+
+        <h2>IDSENGHID</h2>
+
+        <p>
+            Preserving Culture.
+        </p>
+
+        <p>
+            &copy; 2026 IDSENGHID. All rights reserved.
+        </p>
+        <p> Developed by: Maui Kyle</p>
+
+    </footer>
+
 </body>
 </html>
