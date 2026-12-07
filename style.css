@@ -245,18 +245,18 @@ section, footer {
 
 /*CArd*/
 .product-card:nth-child(1){
-    background-image: url("images/bag.jpg");
+    background-image: url("images/redbag.jpg");
     background-size: cover;
     background-position: center;
 }
 
 .product-card:nth-child(2) {
-    background-image: url("images/etc.jpg");
+    background-image: url("images/earring1.jpg");
     background-size: cover;
     background-position: center;
 }
 .product-card:nth-child(3) {
-    background-image: url("images/brc.jpg");
+    background-image: url("images/couplebrc.jpg");
     background-size: cover;
     background-position: bottom;
 }
