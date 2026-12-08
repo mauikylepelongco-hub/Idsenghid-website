@@ -1,20 +1,19 @@
-// ==========================================================
-// IDSENGHID - JavaScript for product.html (basket + order form)
-// Simple JavaScript only: variables, arrays, loops, if/else,
-// functions, and the DOM (getElementById / innerHTML).
-// ==========================================================
 
-// The basket is an ARRAY. Each item inside it looks like this:
-// { name: "Handwoven Bags", price: 850, qty: 2 }
+
+// This is for my  shopping basket and order form.
+// It allows customers to add, remove, and update products
+
+//my basket array that stores items
 var basket = [];
 
 // the peso sign
 var peso = "₱";
 
 
-// ----------------------------------------------------------
+
 // Called by the "Add to Basket" buttons on each product card
-// ----------------------------------------------------------
+//adds product to the shopping basket
+
 function addToBasket(name, price) {
     var found = false;
 
@@ -26,18 +25,19 @@ function addToBasket(name, price) {
         }
     }
 
-    // if it is not there yet, add it as a new item
+    
+    // push() adds a new item to the end of an array.
+    // This adds a new product object with quantity starting at 1.
     if (found == false) {
         basket.push({ name: name, price: price, qty: 1 });
     }
 
+    //calls basket
     showBasket();
 }
 
 
-// ----------------------------------------------------------
-// Called by the + and - buttons inside the basket
-// ----------------------------------------------------------
+// Increases or decreases the quantity of a product.
 function changeQty(index, amount) {
     basket[index].qty = basket[index].qty + amount;
 
@@ -50,18 +50,15 @@ function changeQty(index, amount) {
 }
 
 
-// ----------------------------------------------------------
 // Called by the "Remove" button of an item
-// ----------------------------------------------------------
 function removeItem(index) {
-    basket.splice(index, 1);    // splice(position, how many) removes items from the array
+    basket.splice(index, 1);    
     showBasket();
 }
 
 
-// ----------------------------------------------------------
+
 // Called by the "Clear Basket" button (asks first)
-// ----------------------------------------------------------
 function clearBasket() {
     if (basket.length == 0) {
         alert("Your basket is already empty.");
@@ -72,10 +69,8 @@ function clearBasket() {
 }
 
 
-// ----------------------------------------------------------
-// Draws the basket on the page, the total, and the number
-// beside "Basket" in the menu. Runs every time the basket changes.
-// ----------------------------------------------------------
+// PURPOSE: Displays the products, quantities, and total price.
+
 function showBasket() {
     var html = "";
     var total = 0;
@@ -113,10 +108,9 @@ function showBasket() {
 }
 
 
-// ----------------------------------------------------------
 // Called when the customer presses "Place Order".
 // Checks the form first. "return false" stops the page from reloading.
-// ----------------------------------------------------------
+
 function checkOrder() {
     var message = document.getElementById("order-message");
     var name = document.getElementById("cust-name").value.trim();
